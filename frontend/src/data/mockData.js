@@ -1,0 +1,172 @@
+// ─── Mock Data for Campus Placement AI ───────────────────────────────────────
+
+export const mockStudents = [
+  { id: 1, rollNo: '21CS001', name: 'Arjun Sharma', email: 'arjun.sharma@college.edu', phone: '9876543210', cgpa10: 9.2, cgpaInter: 8.8, cgpaBTech: 8.5, department: 'CSE', proctorId: 1 },
+  { id: 2, rollNo: '21CS002', name: 'Priya Nair', email: 'priya.nair@college.edu', phone: '9876543211', cgpa10: 8.7, cgpaInter: 9.1, cgpaBTech: 9.0, department: 'CSE', proctorId: 1 },
+  { id: 3, rollNo: '21CS003', name: 'Rahul Verma', email: 'rahul.verma@college.edu', phone: '9876543212', cgpa10: 7.5, cgpaInter: 7.8, cgpaBTech: 7.6, department: 'CSE', proctorId: 1 },
+  { id: 4, rollNo: '21CS004', name: 'Sneha Patel', email: 'sneha.patel@college.edu', phone: '9876543213', cgpa10: 9.5, cgpaInter: 9.3, cgpaBTech: 9.2, department: 'CSE', proctorId: 1 },
+  { id: 5, rollNo: '21CS005', name: 'Vikram Singh', email: 'vikram.singh@college.edu', phone: '9876543214', cgpa10: 8.0, cgpaInter: 8.2, cgpaBTech: 8.1, department: 'CSE', proctorId: 2 },
+  { id: 6, rollNo: '21EC001', name: 'Ananya Reddy', email: 'ananya.reddy@college.edu', phone: '9876543215', cgpa10: 8.9, cgpaInter: 8.5, cgpaBTech: 8.7, department: 'ECE', proctorId: 2 },
+  { id: 7, rollNo: '21EC002', name: 'Kiran Kumar', email: 'kiran.kumar@college.edu', phone: '9876543216', cgpa10: 7.9, cgpaInter: 8.0, cgpaBTech: 7.8, department: 'ECE', proctorId: 2 },
+  { id: 8, rollNo: '21ME001', name: 'Deepa Krishnan', email: 'deepa.k@college.edu', phone: '9876543217', cgpa10: 8.3, cgpaInter: 8.1, cgpaBTech: 8.0, department: 'MECH', proctorId: 3 },
+];
+
+export const mockOpportunities = [
+  {
+    id: 1,
+    company: 'Google',
+    logo: 'https://www.google.com/favicon.ico',
+    logoFallback: 'G',
+    logoColor: 'bg-blue-500',
+    type: 'Full-time',
+    typeBadge: 'blue',
+    description: 'Software Engineer role focused on building scalable backend systems using Go and distributed technologies. Work with world-class engineers on products used by billions.',
+    eligibility: 'BTech CGPA ≥ 7.5 | No active backlogs | CSE / ECE / IT',
+    deadline: '2026-08-15',
+    package: '₹28 LPA',
+    location: 'Hyderabad, Bangalore',
+    documents: ['Resume', 'Transcript', 'Offer Letter (if any)'],
+    registeredCount: 42,
+    claimedCount: 18,
+    pendingCount: 24,
+    status: 'active',
+  },
+  {
+    id: 2,
+    company: 'Microsoft',
+    logo: '',
+    logoFallback: 'M',
+    logoColor: 'bg-green-500',
+    type: 'Internship',
+    typeBadge: 'purple',
+    description: 'Software Development Engineer Intern — work on Azure cloud services and contribute to real product features alongside full-time engineers.',
+    eligibility: 'BTech CGPA ≥ 8.0 | No active backlogs | All branches',
+    deadline: '2026-07-30',
+    package: '₹80,000/month',
+    location: 'Hyderabad',
+    documents: ['Resume', 'Academic Transcript', 'ID Proof'],
+    registeredCount: 31,
+    claimedCount: 25,
+    pendingCount: 6,
+    status: 'active',
+  },
+  {
+    id: 3,
+    company: 'Amazon',
+    logo: '',
+    logoFallback: 'A',
+    logoColor: 'bg-amber-500',
+    type: 'Full-time',
+    typeBadge: 'orange',
+    description: 'SDE-1 position working on Amazon retail platform. Build features at massive scale and own end-to-end systems from design to deployment.',
+    eligibility: 'BTech CGPA ≥ 7.0 | CSE / ECE | No backlogs',
+    deadline: '2026-08-05',
+    package: '₹22 LPA',
+    location: 'Bangalore, Chennai',
+    documents: ['Resume', 'Transcript', 'Cover Letter'],
+    registeredCount: 56,
+    claimedCount: 30,
+    pendingCount: 26,
+    status: 'active',
+  },
+  {
+    id: 4,
+    company: 'Infosys',
+    logo: '',
+    logoFallback: 'I',
+    logoColor: 'bg-indigo-500',
+    type: 'Full-time',
+    typeBadge: 'indigo',
+    description: 'Systems Engineer role — part of the digital transformation initiatives serving Fortune 500 clients. Excellent growth track and learning programs.',
+    eligibility: 'BTech CGPA ≥ 6.5 | All branches | 60% throughout academics',
+    deadline: '2026-09-01',
+    package: '₹6.5 LPA',
+    location: 'Multiple locations',
+    documents: ['Resume', 'Transcript', 'Passport Photo'],
+    registeredCount: 89,
+    claimedCount: 45,
+    pendingCount: 44,
+    status: 'active',
+  },
+  {
+    id: 5,
+    company: 'Zomato',
+    logo: '',
+    logoFallback: 'Z',
+    logoColor: 'bg-red-500',
+    type: 'Internship',
+    typeBadge: 'red',
+    description: 'Product & Engineering Internship — work on food delivery logistics, ML recommendations, and growth features across the Zomato super-app.',
+    eligibility: 'BTech CGPA ≥ 7.5 | CSE / ECE / DS',
+    deadline: '2026-07-25',
+    package: '₹60,000/month',
+    location: 'Gurugram (Remote/Hybrid)',
+    documents: ['Resume', 'Portfolio / GitHub'],
+    registeredCount: 22,
+    claimedCount: 10,
+    pendingCount: 12,
+    status: 'active',
+  },
+];
+
+export const mockStudentRegistrations = [
+  { studentId: 1, opportunityId: 1, status: 'verified', claimed: true, lastReminder: '2026-07-10', aiCallStatus: 'Completed' },
+  { studentId: 2, opportunityId: 1, status: 'pending', claimed: false, lastReminder: '2026-07-12', aiCallStatus: 'Scheduled' },
+  { studentId: 3, opportunityId: 1, status: 'claimed', claimed: true, lastReminder: '2026-07-11', aiCallStatus: 'Not Started' },
+  { studentId: 4, opportunityId: 1, status: 'verified', claimed: true, lastReminder: '2026-07-09', aiCallStatus: 'Completed' },
+  { studentId: 5, opportunityId: 1, status: 'pending', claimed: false, lastReminder: '2026-07-13', aiCallStatus: 'Not Started' },
+  { studentId: 1, opportunityId: 2, status: 'claimed', claimed: true, lastReminder: '2026-07-08', aiCallStatus: 'Completed' },
+  { studentId: 2, opportunityId: 2, status: 'verified', claimed: true, lastReminder: '2026-07-07', aiCallStatus: 'Completed' },
+];
+
+export const mockDepartments = [
+  { id: 1, name: 'Computer Science & Engineering', shortName: 'CSE', studentCount: 240, pendingRegistrations: 34, proctorCount: 4, color: 'bg-blue-500' },
+  { id: 2, name: 'Electronics & Communication Engineering', shortName: 'ECE', studentCount: 180, pendingRegistrations: 22, proctorCount: 3, color: 'bg-purple-500' },
+  { id: 3, name: 'Mechanical Engineering', shortName: 'MECH', studentCount: 120, pendingRegistrations: 15, proctorCount: 2, color: 'bg-amber-500' },
+  { id: 4, name: 'Electrical Engineering', shortName: 'EEE', studentCount: 100, pendingRegistrations: 11, proctorCount: 2, color: 'bg-green-500' },
+  { id: 5, name: 'Civil Engineering', shortName: 'CIVIL', studentCount: 90, pendingRegistrations: 8, proctorCount: 2, color: 'bg-red-500' },
+  { id: 6, name: 'Data Science', shortName: 'DS', studentCount: 60, pendingRegistrations: 5, proctorCount: 1, color: 'bg-indigo-500' },
+];
+
+export const mockProctors = [
+  { id: 1, name: 'Dr. Rajesh Kumar', email: 'rajesh.kumar@college.edu', phone: '9000000001', department: 'CSE', assignedStudents: 60, pendingRegistrations: 14, avatar: null, avatarInitials: 'RK', avatarColor: 'bg-blue-500' },
+  { id: 2, name: 'Prof. Meena Sharma', email: 'meena.sharma@college.edu', phone: '9000000002', department: 'CSE', assignedStudents: 60, pendingRegistrations: 20, avatar: null, avatarInitials: 'MS', avatarColor: 'bg-purple-500' },
+  { id: 3, name: 'Dr. Anil Reddy', email: 'anil.reddy@college.edu', phone: '9000000003', department: 'ECE', assignedStudents: 60, pendingRegistrations: 12, avatar: null, avatarInitials: 'AR', avatarColor: 'bg-green-500' },
+  { id: 4, name: 'Prof. Sunita Rao', email: 'sunita.rao@college.edu', phone: '9000000004', department: 'ECE', assignedStudents: 60, pendingRegistrations: 10, avatar: null, avatarInitials: 'SR', avatarColor: 'bg-amber-500' },
+  { id: 5, name: 'Dr. Prasad Nair', email: 'prasad.nair@college.edu', phone: '9000000005', department: 'MECH', assignedStudents: 60, pendingRegistrations: 15, avatar: null, avatarInitials: 'PN', avatarColor: 'bg-red-500' },
+  { id: 6, name: 'Prof. Lavanya Singh', email: 'lavanya.singh@college.edu', phone: '9000000006', department: 'MECH', assignedStudents: 60, pendingRegistrations: 0, avatar: null, avatarInitials: 'LS', avatarColor: 'bg-indigo-500' },
+];
+
+// Current logged-in student mock
+export const currentStudent = {
+  id: 1,
+  name: 'Arjun Sharma',
+  rollNo: '21CS001',
+  email: 'arjun.sharma@college.edu',
+  department: 'CSE',
+  year: '4th Year',
+  avatarInitials: 'AS',
+  registrations: {
+    1: { status: 'verified', claimed: true },
+    2: { status: 'claimed', claimed: true },
+    3: { status: 'pending', claimed: false },
+  }
+};
+
+export const typeBadgeColors = {
+  blue:   'bg-blue-50 text-blue-700',
+  purple: 'bg-purple-50 text-purple-700',
+  orange: 'bg-amber-50 text-amber-700',
+  indigo: 'bg-indigo-50 text-indigo-700',
+  red:    'bg-red-50 text-red-700',
+  green:  'bg-green-50 text-green-700',
+};
+
+export const statusConfig = {
+  pending:  { label: 'Pending',  dot: 'bg-red-500',    badge: 'bg-red-50 text-red-700' },
+  claimed:  { label: 'Claimed',  dot: 'bg-amber-500',  badge: 'bg-amber-50 text-amber-700' },
+  verified: { label: 'Verified', dot: 'bg-green-500',  badge: 'bg-green-50 text-green-700' },
+  active:   { label: 'Active',   dot: 'bg-green-500',  badge: 'bg-green-50 text-green-700' },
+  closed:   { label: 'Closed',   dot: 'bg-gray-400',   badge: 'bg-gray-100 text-gray-600' },
+  draft:    { label: 'Draft',    dot: 'bg-amber-500',  badge: 'bg-amber-50 text-amber-700' },
+};
